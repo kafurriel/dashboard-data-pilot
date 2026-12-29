@@ -115,19 +115,29 @@ Ela permite analisar quanto cada cliente representa, em média, na receita dos p
 
 Também foi criada uma ferramenta específica para que o assistente de IA consulte essa métrica.
 
+## 📸 Demonstração do Projeto
+
+### Dashboard de Vendas
+
+![Dashboard de Vendas](imagens/dashboard%20vendas.png)
+
+### Chat com Inteligência Artificial
+
+![Chat com IA](imagens/dashboard%20chat.png)
+
 ## 📁 Estrutura do projeto
 
 ```text
 data-pilot-dashboard/
-│
+├── imagens/
+│   ├── dashboard chat.png
+│   └── dashboard vendas.png
 ├── app.py
 ├── metrics.py
 ├── tools.py
 ├── sales_clean.csv
-├── .env.example
-├── .gitignore
-├── requirements.txt
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
 ## ▶️ Como executar o projeto
